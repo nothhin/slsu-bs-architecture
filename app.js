@@ -20,6 +20,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initApplyModal();
   initLogoSurfaceToggle();
   initLogoLightbox();
+  initPhotoLightbox();
   initMobileMenu();
   initBackToTop();
 });
@@ -510,6 +511,58 @@ function initLogoLightbox() {
       btn.classList.add('is-active');
       if (track) track.classList.toggle('dark', dark);
       if (stage) stage.classList.toggle('is-dark', dark);
+    });
+  });
+
+  closeBtns.forEach((b) => b.addEventListener('click', close));
+  modal.addEventListener('click', (e) => { if (e.target === modal) close(); });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && modal.classList.contains('is-open')) close();
+  });
+}
+
+/* --------------------------------------------------------------------------
+   13b. Architectural Photo Lightbox on index.html ("VIEW" cursor action)
+   -------------------------------------------------------------------------- */
+function initPhotoLightbox() {
+  const modal = document.getElementById('photo-modal');
+  if (!modal) return;
+
+  const imgEl = document.getElementById('photo-modal-img');
+  const titleEl = document.getElementById('photo-modal-title');
+  const capEl = document.getElementById('photo-modal-caption');
+  const closeBtns = modal.querySelectorAll('[data-close-photo]');
+
+  const targets = [
+    {
+      el: document.querySelector('.expand'),
+      title: 'Tropical Modernism',
+      caption: 'Concept study: cantilevered concrete and hardwood louvers shaped for coastal climate.'
+    },
+    {
+      el: document.querySelector('.overview-media figure'),
+      title: 'Design & Tectonics Studio',
+      caption: 'Handmade museum-board scale model fabrication at SLSU Main Campus.'
+    }
+  ];
+
+  const close = () => {
+    modal.classList.remove('is-open');
+    document.body.style.overflow = '';
+  };
+
+  targets.forEach(({ el, title, caption }) => {
+    if (!el) return;
+    const srcImg = el.querySelector('img');
+    if (!srcImg) return;
+    el.style.cursor = 'pointer';
+    el.addEventListener('click', () => {
+      imgEl.src = srcImg.getAttribute('src');
+      imgEl.alt = srcImg.getAttribute('alt') || title;
+      titleEl.textContent = title;
+      capEl.textContent = caption;
+      modal.classList.add('is-open');
+      document.body.style.overflow = 'hidden';
     });
   });
 
