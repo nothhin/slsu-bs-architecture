@@ -1,0 +1,291 @@
+/* hallmark: 2.0.0 | theme: slsu-editorial-launch | mode: bespoke */
+/* Built on the exact same SLSU editorial system as styles.css, upgraded for immediate 'New Degree Launch' visual impact */
+
+/* Top Institutional Launch Ribbon + Native 2-Way Switcher */
+.launch-strip {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 55;
+  height: 36px;
+  background: var(--navy); color: var(--white);
+  border-bottom: 1px solid var(--line-dark);
+}
+.launch-strip .wrap {
+  height: 100%;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+}
+.launch-announce {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase;
+  color: var(--ink-on-navy-78);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.launch-dot {
+  width: 7px; height: 7px; border-radius: 50%; background: var(--sky); flex: none;
+  box-shadow: 0 0 0 0 var(--sky-70);
+  animation: pulse 2s infinite;
+}
+.launch-announce strong { color: var(--white); font-weight: 700; }
+
+/* Native Top-Bar 2-Way Prototype Switcher (Zero Bottom Overlap) */
+.ui-switch {
+  display: inline-flex; align-items: center; gap: 4px;
+  background: rgba(255, 255, 255, 0.08);
+  padding: 3px; border-radius: 999px; flex: none;
+}
+.ui-switch a {
+  padding: 3px 12px; border-radius: 999px;
+  font-family: var(--display); font-size: 11px; font-weight: 700;
+  letter-spacing: 0.03em; text-transform: uppercase;
+  color: var(--ink-on-navy-78);
+  transition: background-color 0.25s var(--ease-out), color 0.25s var(--ease-out);
+}
+.ui-switch a:hover { color: var(--white); }
+.ui-switch a[aria-current="page"] {
+  background: var(--sky); color: var(--navy);
+}
+
+/* Offset fixed nav & main below the 36px launch strip */
+.has-strip .nav { top: 36px; }
+.has-strip .mobile-menu { inset: calc(var(--nav) + 36px) 0 0 0; }
+.has-strip main { padding-top: calc(var(--nav) + 36px); }
+
+/* Monumental Launch Hero — 100% Above the Fold on 1440x900 & 1366x650 */
+.l-hero {
+  min-height: calc(100svh - var(--nav) - 36px);
+  max-height: 820px;
+  display: flex; align-items: center;
+  padding: 16px 0 24px;
+  border-bottom: 1px solid var(--line);
+}
+.l-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+  gap: 48px;
+  align-items: center;
+}
+
+.l-kicker {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-family: var(--display); font-size: 12px; font-weight: 800;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--blue);
+  margin-bottom: 12px;
+}
+.l-kicker b {
+  display: inline-block; padding: 3px 8px;
+  background: var(--navy); color: var(--white);
+  font-size: 11px; letter-spacing: 0.06em;
+}
+
+.l-title {
+  font-family: var(--display); font-weight: 900; text-transform: uppercase;
+  font-size: clamp(40px, 4.8vw, 72px);
+  line-height: 0.96; letter-spacing: -0.035em;
+  color: var(--navy);
+  margin-bottom: 10px;
+}
+.l-tagline {
+  font-family: var(--display); font-weight: 800;
+  font-size: clamp(18px, 1.8vw, 26px);
+  line-height: 1.2; letter-spacing: -0.02em;
+  color: var(--ink);
+  margin-bottom: 12px;
+}
+.l-tagline span { color: var(--blue); }
+
+.l-lead {
+  font-size: 15px; line-height: 1.62; color: var(--ink-2);
+  max-width: 50ch; margin-bottom: 20px;
+  text-align: justify; hyphens: auto;
+}
+
+/* Primary & Secondary CTAs — Immediate F-Pattern Exit */
+.l-actions {
+  display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+.l-actions .btn, .l-btn-secondary { height: 52px; padding: 0 24px; font-size: 14px; }
+.l-btn-secondary {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-family: var(--display); font-weight: 700;
+  letter-spacing: 0.02em; text-transform: uppercase;
+  color: var(--navy); border: 1.5px solid var(--navy);
+  transition: background-color 0.35s var(--ease-out), color 0.35s var(--ease-out), transform 0.35s var(--ease-out);
+}
+.l-btn-secondary:hover { background: var(--navy); color: var(--white); transform: translateY(-2px); }
+.l-btn-secondary svg { transition: transform 0.4s var(--ease-out); }
+.l-btn-secondary:hover svg { transform: translateY(3px); }
+
+/* Clean Institutional Proof Line (Zero Box Clutter) */
+.l-facts {
+  display: flex; align-items: center; gap: 28px; flex-wrap: wrap;
+  padding-top: 16px; border-top: 1px solid var(--line);
+}
+.l-facts div strong {
+  display: block; font-family: var(--display); font-size: 18px; font-weight: 900;
+  color: var(--navy); line-height: 1.05;
+}
+.l-facts div span { font-size: 12px; font-weight: 500; color: var(--ink-2); }
+
+/* Right Column: Interactive Blueprint-to-Built Hero Stage */
+.l-stage-wrap { display: grid; gap: 10px; }
+.l-stage {
+  position: relative;
+  height: clamp(290px, 34vw, 410px);
+  overflow: hidden;
+  background: var(--navy);
+}
+.l-stage-photo {
+  position: absolute; inset: 0;
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform 0.8s var(--ease-out);
+}
+.l-stage:hover .l-stage-photo { transform: scale(1.03); }
+
+/* Architectural Blueprint Overlay Layer (Wipes cleanly on load or toggle!) */
+.l-blueprint-layer {
+  position: absolute; inset: 0; z-index: 2;
+  background-color: rgba(0, 19, 94, 0.88);
+  background-image:
+    linear-gradient(rgba(91, 163, 248, 0.16) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(91, 163, 248, 0.16) 1px, transparent 1px);
+  background-size: 28px 28px;
+  clip-path: inset(0 0 0 0);
+  transition: clip-path 1.1s var(--ease-io);
+  display: flex; flex-direction: column; justify-content: space-between;
+  padding: 24px;
+  pointer-events: none;
+}
+.l-stage.is-built .l-blueprint-layer {
+  clip-path: inset(0 0 0 100%);
+}
+.l-bp-top {
+  display: flex; justify-content: space-between; align-items: center;
+  font-family: var(--display); font-size: 11px; font-weight: 700;
+  letter-spacing: 0.1em; text-transform: uppercase; color: var(--sky);
+}
+.l-bp-svg {
+  width: 100%; height: 68%;
+  stroke: rgba(250, 251, 253, 0.82); fill: none; stroke-width: 1.3;
+}
+.l-bp-bottom {
+  display: flex; justify-content: space-between; align-items: center;
+  font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--ink-on-navy-78);
+  border-top: 1px solid rgba(91, 163, 248, 0.35);
+  padding-top: 10px;
+}
+
+/* Interactive Mode Toggle Bar Beneath Stage */
+.l-stage-bar {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+}
+.l-stage-caption {
+  font-size: 13px; color: var(--ink-2);
+}
+.l-stage-caption strong { color: var(--navy); font-weight: 700; }
+
+.l-mode-toggle {
+  display: inline-flex; border: 1.5px solid var(--navy); background: var(--white); flex: none;
+}
+.l-mode-btn {
+  padding: 7px 14px;
+  font-family: var(--display); font-size: 11px; font-weight: 800;
+  letter-spacing: 0.05em; text-transform: uppercase;
+  color: var(--navy);
+  transition: background-color 0.25s var(--ease-out), color 0.25s var(--ease-out);
+}
+.l-mode-btn[aria-pressed="true"] {
+  background: var(--navy); color: var(--white);
+}
+
+/* UI 03: Editorial Architecture Student Portrait Frame */
+.l-portrait-wrap { position: relative; }
+.l-portrait-frame {
+  position: relative;
+  height: clamp(340px, 39vw, 460px);
+  overflow: hidden;
+  background: var(--paper-2);
+}
+.l-portrait-frame img {
+  width: 100%; height: 100%;
+  object-fit: cover; object-position: center 18%;
+  transition: transform 0.9s var(--ease-out);
+}
+.l-portrait-frame:hover img { transform: scale(1.03); }
+.l-portrait-tag {
+  position: absolute; left: 20px; bottom: 20px; z-index: 2;
+  background: var(--navy); color: var(--white);
+  padding: 12px 18px;
+  border-left: 3px solid var(--sky);
+}
+.l-portrait-tag span {
+  display: block; font-family: var(--display); font-size: 10px; font-weight: 700;
+  letter-spacing: 0.1em; text-transform: uppercase; color: var(--sky);
+  margin-bottom: 2px;
+}
+.l-portrait-tag strong {
+  display: block; font-family: var(--display); font-size: 14px; font-weight: 800;
+  letter-spacing: 0.01em; color: var(--white);
+}
+
+/* Interactive 5-Year Studio Accordion (Hover/Click Expand) */
+.l-journey {
+  display: flex; gap: 12px; height: 420px;
+}
+.l-year {
+  position: relative; flex: 1; overflow: hidden;
+  background: var(--navy); color: var(--white);
+  display: flex; flex-direction: column; justify-content: space-between;
+  padding: 28px 24px; cursor: pointer; text-align: left;
+  transition: flex 0.7s var(--ease-io);
+}
+.l-year img {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  opacity: 0.24; transform: scale(1.06);
+  transition: opacity 0.6s var(--ease-out), transform 0.9s var(--ease-out);
+}
+.l-year::after {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(0, 19, 94, 0.92) 0%, rgba(0, 19, 94, 0.35) 55%, rgba(0, 19, 94, 0.65) 100%);
+  pointer-events: none;
+}
+.l-year > * { position: relative; z-index: 2; }
+.l-year-top {
+  display: flex; justify-content: space-between; align-items: center;
+  font-family: var(--display); font-size: 13px; font-weight: 800;
+  letter-spacing: 0.08em; text-transform: uppercase; color: var(--sky);
+}
+.l-year-body h3 {
+  font-family: var(--display); font-size: 24px; font-weight: 900;
+  text-transform: uppercase; line-height: 1.05; letter-spacing: -0.02em;
+  color: var(--white); margin-bottom: 10px;
+}
+.l-year-body p {
+  font-size: 15px; line-height: 1.55; color: var(--ink-on-navy-78);
+  max-height: 0; opacity: 0; overflow: hidden;
+  transition: opacity 0.4s var(--ease-out), max-height 0.5s var(--ease-out);
+  text-align: justify; hyphens: auto;
+}
+.l-year.is-active { flex: 2.6; }
+.l-year.is-active img { opacity: 0.62; transform: scale(1); }
+.l-year.is-active .l-year-body h3 { font-size: 32px; }
+.l-year.is-active .l-year-body p { max-height: 140px; opacity: 1; }
+
+/* Responsive */
+@media (max-width: 1100px) {
+  .l-hero { min-height: auto; max-height: none; padding: 36px 0 48px; }
+  .l-hero-grid { grid-template-columns: minmax(0, 1fr); gap: 36px; }
+  .l-journey { flex-direction: column; height: auto; }
+  .l-year { min-height: 160px; }
+  .l-year.is-active { min-height: 240px; }
+  .l-year.is-active .l-year-body h3 { font-size: 24px; }
+}
+@media (max-width: 768px) {
+  .launch-announce { font-size: 10px; }
+  .launch-announce .hide-sm { display: none; }
+  .l-actions .btn, .l-btn-secondary { height: 48px; padding: 0 20px; font-size: 13px; }
+  .l-stage-bar { flex-direction: column; align-items: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .l-blueprint-layer, .l-year, .l-year img, .l-year-body p { transition: none !important; }
+}

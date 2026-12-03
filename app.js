@@ -64,7 +64,7 @@ function initLoader(reducedMotion) {
 }
 
 function triggerHeroEntrance() {
-  const hero = document.querySelector('.hero, .about-hero');
+  const hero = document.querySelector('.hero, .about-hero, .l-hero');
   if (hero) {
     requestAnimationFrame(() => hero.classList.add('is-in'));
   }
