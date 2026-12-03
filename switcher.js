@@ -9,10 +9,11 @@ document.addEventListener('DOMContentLoaded', () => {
 function initPrototypeSwitcher() {
   const routes = [
     { file: 'index.html', num: '01', label: 'Editorial' },
-    { file: 'proto-blueprint.html', num: '02', label: 'Blueprint' },
-    { file: 'proto-campus.html', num: '03', label: 'Campus' },
-    { file: 'proto-gallery.html', num: '04', label: 'Gallery' },
-    { file: 'proto-studio.html', num: '05', label: 'Studio' }
+    { file: 'proto-formal.html', num: '02', label: 'Formal' },
+    { file: 'proto-blueprint.html', num: '03', label: 'Blueprint' },
+    { file: 'proto-campus.html', num: '04', label: 'Campus' },
+    { file: 'proto-gallery.html', num: '05', label: 'Gallery' },
+    { file: 'proto-studio.html', num: '06', label: 'Studio' }
   ];
 
   const path = window.location.pathname.split('/').pop() || 'index.html';

@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Cinematic Dark Exhibition Gallery prototype for Southern Leyte State University BS in Architecture." />
-  <title>Exhibition Gallery, SLSU BS Architecture</title>
+  <meta name="description" content="Architectural Monograph Exhibition prototype for Southern Leyte State University BS in Architecture." />
+  <title>Exhibition Gallery — SLSU BS Architecture</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="proto-gallery.css" />
   <link rel="stylesheet" href="switcher.css" />
 </head>
@@ -16,121 +16,190 @@
     <div class="gl-wrap gl-nav-inner">
       <a href="proto-gallery.html" class="gl-brand">
         <img src="assets/program-logo.png" alt="SLSU Faculty of Architecture" />
-        <div><strong>BS Architecture</strong><span>Southern Leyte State University</span></div>
+        <div>
+          <strong>BS Architecture</strong>
+          <span>Southern Leyte State University</span>
+        </div>
       </a>
       <nav class="gl-links" aria-label="Main">
-        <a href="#exhibition">Exhibition</a>
+        <a href="#plates">Exhibition</a>
         <a href="#pillars">Curriculum</a>
         <a href="#careers">Careers</a>
+        <a href="#admissions">Admissions</a>
         <a href="about.html">About Us</a>
       </nav>
-      <button type="button" class="gl-btn" data-open-apply>Apply Now</button>
+      <button type="button" class="gl-nav-cta" data-open-apply>
+        <span>Apply Now</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </button>
     </div>
   </header>
 
   <main>
-    <section class="gl-hero">
-      <img src="assets/hero-architecture.jpg" alt="Contemporary tropical-modernist pavilion beside a reflecting pool" class="gl-hero-img" />
-      <div class="gl-hero-scrim" aria-hidden="true"></div>
-      <div class="gl-wrap gl-hero-content">
-        <div>
-          <h1>Architecture Shaped by Coast and Climate.</h1>
-          <p>Southern Leyte State University introduces a five-year Bachelor of Science in Architecture. Master sustainable design, structural innovation, and 3D modeling (CAD and BIM) to create inspiring spaces.</p>
-        </div>
-        <div class="gl-hero-right">
-          <span class="gl-hero-meta">Main Campus, Sogod / First Intake AY 2026-2027</span>
+    <!-- Split Architectural Monograph Hero with Live Plate Switcher -->
+    <section id="plates" class="gl-hero">
+      <div class="gl-wrap gl-hero-grid">
+        <div class="gl-hero-copy">
+          <p class="gl-kicker"><span>Exhibition 05</span><i></i><span>Main Campus, Sogod · AY 2026–2027</span></p>
+          <h1>Form Follows <em>Climate.</em></h1>
+          <p class="gl-lead">
+            An architectural education shaped by Southern Leyte’s coast, monsoon winds, and tropical light. Five years of studio craft, resilient engineering, and digital fabrication at SLSU.
+          </p>
+          <div class="gl-specs" aria-label="Program details">
+            <div><strong>05 Years</strong><span>Degree Track</span></div>
+            <div><strong>10 Studios</strong><span>Hands-On Design</span></div>
+            <div><strong>PRC Ready</strong><span>Licensure Path</span></div>
+          </div>
           <div class="gl-hero-actions">
-            <button type="button" class="gl-btn" data-open-apply>Apply Now</button>
-            <a href="#exhibition" class="gl-btn gl-btn-ghost">View Plates</a>
+            <button type="button" class="gl-btn" data-open-apply>
+              <span>Apply for Admission</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </button>
+            <a href="#pillars" class="gl-text-link">Explore Curriculum</a>
           </div>
         </div>
-      </div>
-    </section>
 
-    <section id="exhibition" class="gl-section" data-anim>
-      <div class="gl-wrap">
-        <div class="gl-head">
-          <h2>Studio Exhibition Plates</h2>
-          <p>Select any plate below to inspect the architectural craft, physical modeling, and studio critiques students experience across ten semesters.</p>
-        </div>
-
-        <div class="gl-stage">
-          <figure class="gl-stage-main">
-            <img id="gl-main-img" src="assets/hero-architecture.jpg" alt="Coastal Studio Pavilion" />
-            <figcaption class="gl-stage-caption">
-              <h3 id="gl-main-title">Plate 01: Coastal Pavilion</h3>
-              <p id="gl-main-desc">Cantilevered concrete and hardwood louvers engineered for tropical coastal airflow and storm resistance.</p>
+        <div class="gl-plate-col">
+          <figure class="gl-plate-frame">
+            <div class="gl-plate-media">
+              <img id="gl-main-img" src="assets/hero-architecture.jpg" alt="Cantilevered concrete and hardwood louvers engineered for tropical coastal airflow" />
+              <span class="gl-plate-index" id="gl-main-num">PLATE 01 / 04</span>
+            </div>
+            <figcaption class="gl-plate-plaque">
+              <strong id="gl-main-title">Coastal Timber Pavilion</strong>
+              <span id="gl-main-desc">Cantilevered concrete and hardwood louvers tuned for tropical airflow and storm resilience.</span>
             </figcaption>
           </figure>
 
-          <div class="gl-thumbs" role="group" aria-label="Exhibition plates">
-            <button type="button" class="gl-thumb" aria-pressed="true" data-plate-img="assets/hero-architecture.jpg" data-plate-title="Plate 01: Coastal Pavilion" data-plate-desc="Cantilevered concrete and hardwood louvers engineered for tropical coastal airflow and storm resistance.">
-              <img src="assets/hero-architecture.jpg" alt="" />
-              <div><strong>Coastal Pavilion</strong><span>Tropical Modernism</span></div>
+          <div class="gl-plate-bar" role="group" aria-label="Select exhibition plate">
+            <button type="button" class="gl-plate-tab" aria-pressed="true"
+              data-plate-num="PLATE 01 / 04"
+              data-plate-img="assets/hero-architecture.jpg"
+              data-plate-title="Coastal Timber Pavilion"
+              data-plate-desc="Cantilevered concrete and hardwood louvers tuned for tropical airflow and storm resilience.">
+              <span>01</span><strong>Coastal Pavilion</strong>
             </button>
-            <button type="button" class="gl-thumb" aria-pressed="false" data-plate-img="assets/facade.jpg" data-plate-title="Plate 02: Concrete Facade" data-plate-desc="Raw board-formed concrete and Filipino breeze-block walls casting deep afternoon shade.">
-              <img src="assets/facade.jpg" alt="" />
-              <div><strong>Concrete Facade</strong><span>Regional Craft</span></div>
+            <button type="button" class="gl-plate-tab" aria-pressed="false"
+              data-plate-num="PLATE 02 / 04"
+              data-plate-img="assets/facade.jpg"
+              data-plate-title="Board-Formed Facade"
+              data-plate-desc="Raw concrete and Filipino breeze-block walls casting deep afternoon shade across studio corridors.">
+              <span>02</span><strong>Concrete Facade</strong>
             </button>
-            <button type="button" class="gl-thumb" aria-pressed="false" data-plate-img="assets/model.jpg" data-plate-title="Plate 03: Scale Model" data-plate-desc="Handmade museum-board terraced building model testing proportion, columns, and roof overhangs.">
-              <img src="assets/model.jpg" alt="" />
-              <div><strong>Scale Model</strong><span>Tectonic Prototyping</span></div>
+            <button type="button" class="gl-plate-tab" aria-pressed="false"
+              data-plate-num="PLATE 03 / 04"
+              data-plate-img="assets/model.jpg"
+              data-plate-title="Tectonic Scale Model"
+              data-plate-desc="Handmade museum-board terraced model testing structural bays, columns, and deep roof overhangs.">
+              <span>03</span><strong>Scale Model</strong>
             </button>
-            <button type="button" class="gl-thumb" aria-pressed="false" data-plate-img="assets/critique.jpg" data-plate-title="Plate 04: Studio Pin-Up" data-plate-desc="Architecture students defending architectural sections and plans during semesterly jury critiques.">
-              <img src="assets/critique.jpg" alt="" />
-              <div><strong>Studio Pin-Up</strong><span>Jury Critiques</span></div>
+            <button type="button" class="gl-plate-tab" aria-pressed="false"
+              data-plate-num="PLATE 04 / 04"
+              data-plate-img="assets/critique.jpg"
+              data-plate-title="Semester Jury Pin-Up"
+              data-plate-desc="Architecture students defending architectural sections, plans, and massing during live studio critiques.">
+              <span>04</span><strong>Studio Pin-Up</strong>
             </button>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- Program Overview & Core Curriculum Pillars -->
     <section id="pillars" class="gl-section" data-anim>
       <div class="gl-wrap">
-        <div class="gl-head">
-          <h2>Four Core Pillars</h2>
-          <p>Ten studios bridging classical composition, sustainable building systems, and 3D digital fabrication.</p>
+        <div class="gl-sec-head">
+          <div>
+            <p class="gl-kicker"><span>01</span><i></i><span>Program Overview &amp; Core Curriculum</span></p>
+            <h2>Four Architectural <em>Pillars</em></h2>
+          </div>
+          <p class="gl-sec-note">The five-year BS in Architecture at SLSU Sogod unites ten progressive design studios bridging hand-drafted composition, tropical building systems, and 3D digital fabrication.</p>
         </div>
-        <div class="gl-list">
-          <article class="gl-row"><span>01</span><h3>Design with Purpose</h3><p>Spatial composition, theory, and human-centered architectural design from first-year studio through thesis.</p></article>
-          <article class="gl-row"><span>02</span><h3>Build Communities</h3><p>Resilient coastal master planning, civic plazas, and disaster-ready municipal housing for Eastern Visayas.</p></article>
-          <article class="gl-row"><span>03</span><h3>Champion Sustainability</h3><p>Passive ventilation, solar orientation, and low-carbon regional materials tuned to a tropical climate.</p></article>
-          <article class="gl-row"><span>04</span><h3>Innovate with Technology</h3><p>3D CAD drafting, Revit BIM digital twins, structural simulation, and fabrication labs.</p></article>
+
+        <div class="gl-ledger">
+          <article class="gl-row">
+            <span class="gl-row-num">01</span>
+            <h3>Design with Purpose</h3>
+            <p>Spatial composition, architectural theory, and human-centered design from first-year studio fundamentals through capstone thesis.</p>
+          </article>
+          <article class="gl-row">
+            <span class="gl-row-num">02</span>
+            <h3>Build Communities</h3>
+            <p>Resilient coastal master planning, civic plazas, and disaster-ready municipal housing rooted in Southern Leyte and Eastern Visayas.</p>
+          </article>
+          <article class="gl-row">
+            <span class="gl-row-num">03</span>
+            <h3>Champion Sustainability</h3>
+            <p>Passive cross-ventilation, solar orientation, rainwater harvesting, and low-carbon regional materials tuned to a tropical climate.</p>
+          </article>
+          <article class="gl-row">
+            <span class="gl-row-num">04</span>
+            <h3>Innovate with Technology</h3>
+            <p>Precision CAD drafting, Revit BIM digital twins, structural daylight simulation, and hands-on studio model fabrication.</p>
+          </article>
         </div>
       </div>
     </section>
 
+    <!-- Career Pathways -->
     <section id="careers" class="gl-section" data-anim>
       <div class="gl-wrap">
-        <div class="gl-head">
-          <h2>Career Pathways</h2>
-          <p>Graduates are prepared for the PRC Architect Licensure Examination and leadership across four tracks.</p>
+        <div class="gl-sec-head">
+          <div>
+            <p class="gl-kicker"><span>02</span><i></i><span>After Graduation</span></p>
+            <h2>Four Career <em>Pathways</em></h2>
+          </div>
+          <p class="gl-sec-note">Graduates are prepared for the PRC Architect Licensure Examination and leadership across design, planning, and construction.</p>
         </div>
+
         <div class="gl-careers">
-          <article class="gl-career"><h3>Architectural Designer</h3><p>Lead residential, civic, and commercial projects from concept sketches to full blueprints.</p></article>
-          <article class="gl-career"><h3>Urban Planner</h3><p>Shape climate-resilient town master plans, coastal corridors, and sustainable housing.</p></article>
-          <article class="gl-career"><h3>BIM Specialist</h3><p>Coordinate 3D Building Information Models and digital twins for global engineering firms.</p></article>
-          <article class="gl-career"><h3>Project Manager</h3><p>Direct site execution, schedules, budgets, and multidisciplinary construction teams.</p></article>
+          <article class="gl-career">
+            <span>Track 01</span>
+            <h3>Architectural Designer</h3>
+            <p>Lead residential, civic, and commercial projects from concept sketches and massing models to full construction blueprints.</p>
+          </article>
+          <article class="gl-career">
+            <span>Track 02</span>
+            <h3>Urban Planner</h3>
+            <p>Shape climate-resilient town master plans, walkable coastal corridors, and sustainable public housing developments.</p>
+          </article>
+          <article class="gl-career">
+            <span>Track 03</span>
+            <h3>BIM Specialist</h3>
+            <p>Coordinate 3D Building Information Models, clash detection, and digital twins for architecture and engineering firms.</p>
+          </article>
+          <article class="gl-career">
+            <span>Track 04</span>
+            <h3>Project Manager</h3>
+            <p>Direct site execution, construction schedules, cost budgets, and multidisciplinary engineering teams from groundbreak to handover.</p>
+          </article>
         </div>
       </div>
     </section>
 
+    <!-- Admissions -->
     <section id="admissions" class="gl-section" data-anim>
       <div class="gl-wrap">
         <div class="gl-admit">
           <div>
-            <h2 style="font-family: var(--gl-serif); font-size: 40px; font-weight: 500;">Admission Requirements</h2>
-            <ul>
-              <li>Form 138 / SHS Report Card</li>
-              <li>PSA Birth Certificate</li>
-              <li>2x2 ID Photos (2 pcs)</li>
-              <li>Certificate of Good Moral Character</li>
-              <li>Passing SLSU Entrance Exam</li>
+            <p class="gl-kicker"><span>03</span><i></i><span>Admissions · AY 2026–2027</span></p>
+            <h2>Entry <em>Requirements</em></h2>
+            <ul class="gl-req-list">
+              <li><span>01</span>Form 138 / Senior High School Report Card</li>
+              <li><span>02</span>PSA Birth Certificate</li>
+              <li><span>03</span>2×2 ID Photos (2 pieces, white background)</li>
+              <li><span>04</span>Certificate of Good Moral Character</li>
+              <li><span>05</span>Passing Score in the SLSU Entrance Exam</li>
             </ul>
           </div>
-          <div class="gl-admit-cta">
-            <p>Pre-registration for AY 2026-2027 is open for incoming college freshmen.</p>
-            <button type="button" class="gl-btn" data-open-apply>Apply Now</button>
+          <div class="gl-admit-box">
+            <span class="gl-admit-tag">First Intake Open</span>
+            <h3>Reserve Your Studio Seat</h3>
+            <p>Submit your pre-registration for the proposed BS in Architecture at Southern Leyte State University, Main Campus, Sogod.</p>
+            <button type="button" class="gl-btn" data-open-apply>
+              <span>Pre-Register Now</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </button>
           </div>
         </div>
       </div>
@@ -139,8 +208,8 @@
 
   <footer class="gl-footer">
     <div class="gl-wrap gl-footer-inner">
-      <span>Southern Leyte State University, Main Campus, Sogod</span>
-      <a href="about.html">About Us: Meet the Design Agency &amp; Personal Logos</a>
+      <span>Southern Leyte State University · Main Campus, Sogod · BS Architecture</span>
+      <a href="about.html">Campaign by Arch Atelier — Meet the 5 Designers →</a>
     </div>
   </footer>
 
@@ -148,7 +217,10 @@
   <div class="modal-backdrop" id="apply-modal" role="dialog" aria-modal="true" aria-labelledby="apply-title">
     <div class="modal-dialog">
       <div class="modal-header">
-        <h3 id="apply-title">Pre-Register</h3>
+        <div>
+          <span class="gl-admit-tag">AY 2026–2027</span>
+          <h3 id="apply-title">Pre-Register</h3>
+        </div>
         <button type="button" class="modal-close" data-close-apply aria-label="Close">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
         </button>
@@ -166,7 +238,7 @@
               <option>Project Manager</option>
             </select>
           </div>
-          <button type="submit" class="gl-btn" style="width: 100%;">Submit Application</button>
+          <button type="submit" class="gl-btn" style="width: 100%; justify-content: center;">Submit Pre-Registration</button>
         </form>
       </div>
       <div id="apply-success-wrap" class="form-success" hidden>
@@ -179,12 +251,24 @@
 
   <script src="switcher.js"></script>
   <script>
+    const plateImg = document.getElementById('gl-main-img');
+    const plateNum = document.getElementById('gl-main-num');
+    const plateTitle = document.getElementById('gl-main-title');
+    const plateDesc = document.getElementById('gl-main-desc');
+
     document.querySelectorAll('[data-plate-img]').forEach((btn) => {
       btn.addEventListener('click', () => {
+        if (btn.getAttribute('aria-pressed') === 'true') return;
         document.querySelectorAll('[data-plate-img]').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
-        document.getElementById('gl-main-img').src = btn.getAttribute('data-plate-img');
-        document.getElementById('gl-main-title').textContent = btn.getAttribute('data-plate-title');
-        document.getElementById('gl-main-desc').textContent = btn.getAttribute('data-plate-desc');
+        plateImg.classList.add('is-fading');
+        setTimeout(() => {
+          plateImg.src = btn.getAttribute('data-plate-img');
+          plateImg.alt = btn.getAttribute('data-plate-title');
+          plateNum.textContent = btn.getAttribute('data-plate-num');
+          plateTitle.textContent = btn.getAttribute('data-plate-title');
+          plateDesc.textContent = btn.getAttribute('data-plate-desc');
+          plateImg.classList.remove('is-fading');
+        }, 160);
       });
     });
   </script>
