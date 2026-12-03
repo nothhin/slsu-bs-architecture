@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Modular Bento Studio prototype for SLSU BS in Architecture with an interactive Year 1 to Year 5 studio explorer." />
+  <title>Modular Studio, SLSU BS Architecture</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="proto-studio.css" />
+  <link rel="stylesheet" href="switcher.css" />
+</head>
+<body>
+  <header class="st-nav">
+    <div class="st-wrap st-nav-inner">
+      <a href="proto-studio.html" class="st-brand">
+        <img src="assets/program-logo.png" alt="SLSU Faculty of Architecture" />
+        <div><strong>BS Architecture</strong><span>Southern Leyte State University</span></div>
+      </a>
+      <nav class="st-links" aria-label="Main">
+        <a href="#roadmap">5-Year Studio</a>
+        <a href="#careers">Careers</a>
+        <a href="#admissions">Admissions</a>
+        <a href="about.html">About Us</a>
+      </nav>
+      <button type="button" class="st-btn" data-open-apply>Apply Now</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="st-hero">
+      <div class="st-wrap st-bento-hero">
+        <div class="st-tile st-tile-main">
+          <div>
+            <h1>Build the Future with SLSU BS Architecture.</h1>
+            <p>A modular five-year studio degree at Main Campus, Sogod. Master sustainable tropical design, structural innovation, and 3D modeling (CAD and BIM) to create spaces that serve communities.</p>
+          </div>
+          <div class="st-actions">
+            <button type="button" class="st-btn" data-open-apply>Apply Now</button>
+            <a href="#roadmap" class="st-btn st-btn-outline">Explore 5-Year Roadmap</a>
+            <a href="about.html" class="st-btn st-btn-outline">About Us</a>
+          </div>
+        </div>
+
+        <figure class="st-tile st-tile-photo">
+          <img src="assets/facade.jpg" alt="Tropical-modernist concrete school building facade" />
+        </figure>
+
+        <div class="st-tile st-tile-navy">
+          <strong>5 YRS</strong>
+          <span>10 progressive design studios and 198 CHED-aligned credit units</span>
+        </div>
+
+        <div class="st-tile st-tile-seal">
+          <img src="assets/program-logo.png" alt="SLSU Faculty of Architecture Official Seal" />
+          <span>Main Campus, Sogod</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive 5-Year Studio Explorer -->
+    <section id="roadmap" class="st-section" data-anim>
+      <div class="st-wrap">
+        <div class="st-sec-head">
+          <h2>Inside the 5-Year Studio</h2>
+          <div class="st-year-tabs" role="group" aria-label="Select year level">
+            <button type="button" class="st-year-btn" aria-pressed="true" data-year="1">Year 1</button>
+            <button type="button" class="st-year-btn" aria-pressed="false" data-year="2">Year 2</button>
+            <button type="button" class="st-year-btn" aria-pressed="false" data-year="3">Year 3</button>
+            <button type="button" class="st-year-btn" aria-pressed="false" data-year="4">Year 4</button>
+            <button type="button" class="st-year-btn" aria-pressed="false" data-year="5">Year 5</button>
+          </div>
+        </div>
+
+        <div class="st-explorer">
+          <div class="st-exp-info">
+            <div>
+              <div class="st-exp-badge" id="yr-badge">YEAR 1 / FOUNDATIONS</div>
+              <h3 id="yr-title">Drawing, Form, and Spatial Fundamentals</h3>
+              <p id="yr-desc">Learn freehand sketching, orthographic projection, architectural theory, and physical scale modeling using museum board and tracing paper.</p>
+            </div>
+            <div class="st-exp-tools" id="yr-tools">
+              <span>Hand Drafting</span>
+              <span>Scale Models</span>
+              <span>Visual Communication</span>
+            </div>
+          </div>
+          <figure class="st-exp-photo">
+            <img id="yr-img" src="assets/drafting.jpg" alt="Student drafting floor plan on tracing paper" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="careers" class="st-section" data-anim>
+      <div class="st-wrap">
+        <div class="st-sec-head">
+          <h2>Four Career Tracks</h2>
+        </div>
+        <div class="st-bento-grid">
+          <article class="st-card-sm">
+            <span>TRACK 01</span>
+            <h3>Architectural Designer</h3>
+            <p>Lead residential, civic, and commercial building projects from schematic design to construction blueprints.</p>
+          </article>
+          <article class="st-card-sm">
+            <span>TRACK 02</span>
+            <h3>Urban Planner</h3>
+            <p>Plan climate-resilient towns, coastal transit corridors, and sustainable housing across Eastern Visayas.</p>
+          </article>
+          <article class="st-card-sm">
+            <span>TRACK 03</span>
+            <h3>BIM Specialist</h3>
+            <p>Manage 3D Building Information Models, clash detection, and digital twins for engineering teams.</p>
+          </article>
+          <article class="st-card-sm">
+            <span>TRACK 04</span>
+            <h3>Project Manager</h3>
+            <p>Direct site execution, budgets, timelines, and quality assurance for multidisciplinary builds.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="admissions" class="st-section" data-anim>
+      <div class="st-wrap st-admit">
+        <div class="st-admit-list">
+          <h2>Admission Requirements</h2>
+          <ul>
+            <li>Form 138 / SHS Report Card</li>
+            <li>PSA Birth Certificate</li>
+            <li>2x2 ID Photos (2 pcs)</li>
+            <li>Certificate of Good Moral Character</li>
+            <li>Passing SLSU Entrance Exam</li>
+          </ul>
+        </div>
+        <div class="st-admit-cta">
+          <div>
+            <h3>AY 2026–2027</h3>
+            <p>Pre-register now for the inaugural BS Architecture cohort at SLSU Main Campus, Sogod.</p>
+          </div>
+          <button type="button" class="st-btn st-btn-light" data-open-apply>Start Application</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="st-footer">
+    <div class="st-wrap st-footer-inner">
+      <span>Southern Leyte State University, Main Campus, Sogod</span>
+      <a href="about.html">About Us: Design Agency &amp; Personal Logos</a>
+    </div>
+  </footer>
+
+  <!-- Apply Modal -->
+  <div class="modal-backdrop" id="apply-modal" role="dialog" aria-modal="true" aria-labelledby="apply-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="apply-title">Pre-Register: BS Architecture</h3>
+        <button type="button" class="modal-close" data-close-apply aria-label="Close">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div id="apply-form-wrap">
+        <form id="apply-form" class="form-grid">
+          <div class="form-field"><label for="applicant-name">Full Name</label><input id="applicant-name" type="text" placeholder="Juan Dela Cruz" required /></div>
+          <div class="form-field"><label for="applicant-email">Email</label><input id="applicant-email" type="email" placeholder="name@example.com" required /></div>
+          <div class="form-field">
+            <label for="applicant-track">Career Track Interest</label>
+            <select id="applicant-track" required>
+              <option>Architectural Designer</option>
+              <option>Urban Planner</option>
+              <option>BIM Specialist</option>
+              <option>Project Manager</option>
+            </select>
+          </div>
+          <button type="submit" class="st-btn" style="width: 100%;">Submit Application</button>
+        </form>
+      </div>
+      <div id="apply-success-wrap" class="form-success" hidden>
+        <h4>Application Received</h4>
+        <p>Thank you, <strong id="confirm-applicant-name">Applicant</strong>. Your interest in <strong id="confirm-track-name">BS Architecture</strong> has been recorded.</p>
+        <button type="button" id="apply-reset-btn" class="st-btn">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="switcher.js"></script>
+  <script>
+    (function () {
+      const years = {
+        1: {
+          badge: 'YEAR 1 / FOUNDATIONS',
+          title: 'Drawing, Form, and Spatial Fundamentals',
+          desc: 'Learn freehand sketching, orthographic projection, architectural theory, and physical scale modeling using museum board and tracing paper.',
+          tools: ['Hand Drafting', 'Scale Models', 'Visual Communication'],
+          img: 'assets/drafting.jpg'
+        },
+        2: {
+          badge: 'YEAR 2 / TROPICAL DESIGN',
+          title: 'Residential Craft and Passive Cooling',
+          desc: 'Design climate-responsive tropical homes while learning AutoCAD technical drafting, building materials, and site orientation.',
+          tools: ['AutoCAD', 'Tropical Design', 'Building Technology'],
+          img: 'assets/model.jpg'
+        },
+        3: {
+          badge: 'YEAR 3 / BIM & STRUCTURES',
+          title: '3D BIM Modeling and Structural Systems',
+          desc: 'Transition to Revit Building Information Modeling, typhoon-resilient structural framing, and multi-story institutional design.',
+          tools: ['Revit BIM', 'Structural Framing', 'Site Planning'],
+          img: 'assets/facade.jpg'
+        },
+        4: {
+          badge: 'YEAR 4 / COMMUNITIES',
+          title: 'Coastal Urbanism and Civic Architecture',
+          desc: 'Partner with Southern Leyte municipalities to plan flood-resilient neighborhoods, public halls, and sustainable civic infrastructure.',
+          tools: ['Urban Master Planning', 'Green Building', 'Jury Pin-Ups'],
+          img: 'assets/critique.jpg'
+        },
+        5: {
+          badge: 'YEAR 5 / CAPSTONE & LICENSURE',
+          title: 'Architectural Thesis and Professional Practice',
+          desc: 'Defend an original fifth-year architectural thesis, study building laws and project management, and prepare for the PRC Architect Licensure Exam.',
+          tools: ['Architectural Thesis', 'Project Management', 'PRC ALE Prep'],
+          img: 'assets/hero-architecture.jpg'
+        }
+      };
+
+      document.querySelectorAll('[data-year]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const y = years[btn.getAttribute('data-year')];
+          document.querySelectorAll('[data-year]').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+          document.getElementById('yr-badge').textContent = y.badge;
+          document.getElementById('yr-title').textContent = y.title;
+          document.getElementById('yr-desc').textContent = y.desc;
+          document.getElementById('yr-img').src = y.img;
+          document.getElementById('yr-tools').innerHTML = y.tools.map((t) => `<span>${t}</span>`).join('');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

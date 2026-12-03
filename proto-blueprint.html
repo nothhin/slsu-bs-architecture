@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Interactive Architectural Blueprint prototype for the proposed BS in Architecture program at Southern Leyte State University." />
+  <title>BS Architecture Blueprint, Southern Leyte State University</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="proto-blueprint.css" />
+  <link rel="stylesheet" href="switcher.css" />
+</head>
+<body>
+  <header class="bp-nav">
+    <div class="bp-wrap bp-nav-inner">
+      <a href="proto-blueprint.html" class="bp-brand">
+        <img src="assets/program-logo.png" alt="SLSU Faculty of Architecture" />
+        <span class="bp-brand-name">BS Architecture<small>SLSU SOGOD / SHEET A-01</small></span>
+      </a>
+      <nav class="bp-links" aria-label="Main">
+        <a href="#curriculum">Curriculum</a>
+        <a href="#careers">Careers</a>
+        <a href="#admissions">Admissions</a>
+        <a href="about.html">About Us</a>
+      </nav>
+      <button type="button" class="bp-btn" data-open-apply>Apply Now</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="bp-hero">
+      <div class="bp-wrap bp-hero-grid">
+        <div>
+          <p class="bp-sheet-code">SLSU MAIN CAMPUS / NEW PROGRAM / AY 2026-2027</p>
+          <h1>Build the Future on Every Blueprint.</h1>
+          <p class="bp-lead">Design the future with SLSU's BS in Architecture. Master sustainable design, structural innovation, and 3D modeling (CAD and BIM) to create inspiring, storm-resilient spaces.</p>
+          <div class="bp-actions">
+            <button type="button" class="bp-btn" data-open-apply>Apply Now</button>
+            <a href="#curriculum" class="bp-btn bp-btn-ghost">Inspect Curriculum</a>
+            <a href="about.html" class="bp-btn bp-btn-ghost">About Us</a>
+          </div>
+          <div class="bp-meta-strip">
+            <div class="bp-meta-cell"><span>DURATION</span><strong>5 Years</strong></div>
+            <div class="bp-meta-cell"><span>STUDIOS</span><strong>10 Terms</strong></div>
+            <div class="bp-meta-cell"><span>CREDITS</span><strong>198 Units</strong></div>
+            <div class="bp-meta-cell"><span>LICENSURE</span><strong>PRC ALE</strong></div>
+          </div>
+        </div>
+
+        <figure class="bp-drawing" aria-label="Interactive architectural layer viewer">
+          <div class="bp-drawing-bar">
+            <span class="bp-drawing-title">FIG 01 / COASTAL STUDIO PAVILION</span>
+            <div class="bp-layer-tabs" role="group" aria-label="Blueprint inspection layers">
+              <button type="button" class="bp-layer-btn" aria-pressed="true" data-bp-layer="0">01 Structure</button>
+              <button type="button" class="bp-layer-btn" aria-pressed="false" data-bp-layer="1">02 Climate</button>
+              <button type="button" class="bp-layer-btn" aria-pressed="false" data-bp-layer="2">03 BIM 3D</button>
+            </div>
+          </div>
+          <div class="bp-viewport">
+            <img src="assets/hero-architecture.jpg" alt="Contemporary tropical-modernist pavilion overlooking a coastal bay" />
+            <div class="bp-pin bp-pin-1 is-active" data-bp-pin="0">
+              <b>LAYER 01 / CANTILEVERED FRAME</b>
+              Reinforced concrete slabs engineered for Eastern Visayas typhoon wind loads and seismic resilience.
+            </div>
+            <div class="bp-pin bp-pin-2" data-bp-pin="1">
+              <b>LAYER 02 / PASSIVE COOLING</b>
+              Hardwood vertical louvers and deep roof overhangs cut solar heat gain while guiding coastal breezes.
+            </div>
+            <div class="bp-pin bp-pin-3" data-bp-pin="2">
+              <b>LAYER 03 / DIGITAL TWIN (BIM)</b>
+              Modeled in Revit and AutoCAD from schematic massing to clash-free construction documentation.
+            </div>
+          </div>
+          <div class="bp-drawing-foot">
+            <span>SCALE 1:100 / CONCEPT STUDY</span>
+            <span>CLICK LAYERS ABOVE TO INSPECT</span>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="curriculum" class="bp-section" data-anim>
+      <div class="bp-wrap">
+        <div class="bp-sec-head">
+          <h2>Four Core Curriculum Bays</h2>
+          <p>Ten progressive design studios connecting spatial composition, resilient town planning, tropical building science, and digital CAD/BIM fabrication.</p>
+        </div>
+        <div class="bp-bays">
+          <article class="bp-bay">
+            <div>
+              <div class="bp-bay-num">BAY 01</div>
+              <h3>Design with Purpose</h3>
+              <p>Spatial composition, architectural theory, and human-centered problem solving from first-year drafting to fifth-year thesis.</p>
+            </div>
+            <div class="bp-bay-tags">Design Fundamentals, Space and Form, Civic Studios</div>
+          </article>
+          <article class="bp-bay">
+            <div>
+              <div class="bp-bay-num">BAY 02</div>
+              <h3>Build Communities</h3>
+              <p>Plan coastal neighborhoods, inclusive public plazas, and disaster-ready municipal infrastructure across Southern Leyte.</p>
+            </div>
+            <div class="bp-bay-tags">Site Planning, Community Housing, Coastal Resilience</div>
+          </article>
+          <article class="bp-bay">
+            <div>
+              <div class="bp-bay-num">BAY 03</div>
+              <h3>Champion Sustainability</h3>
+              <p>Passive ventilation, solar orientation, and low-carbon regional materials designed specifically for tropical islands.</p>
+            </div>
+            <div class="bp-bay-tags">Tropical Design, Green Building, Environmental Systems</div>
+          </article>
+          <article class="bp-bay">
+            <div>
+              <div class="bp-bay-num">BAY 04</div>
+              <h3>Innovate with Tech</h3>
+              <p>3D modeling (CAD and BIM), structural simulation, and digital fabrication for accurate construction blueprints.</p>
+            </div>
+            <div class="bp-bay-tags">CAD Drafting, 3D BIM Modeling, Digital Fabrication</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="careers" class="bp-section" data-anim>
+      <div class="bp-wrap bp-split">
+        <figure class="bp-photo-box">
+          <img src="assets/drafting.jpg" alt="Student hand drafting an architectural floor plan on tracing paper" />
+          <figcaption><span>DRAFTING TABLE / YEAR 1 TO 5</span><span>SLSU STUDIO</span></figcaption>
+        </figure>
+        <div>
+          <div class="bp-sec-head" style="margin-bottom: 24px;">
+            <h2>Four Career Pathways</h2>
+          </div>
+          <div class="bp-careers">
+            <article class="bp-career">
+              <h3>01 / Architectural Designer</h3>
+              <p>Lead residential, civic, and commercial building projects from concept sketches to full construction blueprints.</p>
+            </article>
+            <article class="bp-career">
+              <h3>02 / Urban Planner</h3>
+              <p>Shape climate-resilient municipal master plans, transit corridors, and sustainable coastal housing.</p>
+            </article>
+            <article class="bp-career">
+              <h3>03 / BIM Specialist</h3>
+              <p>Build and coordinate 3D Building Information Models and clash-free digital twins for global firms.</p>
+            </article>
+            <article class="bp-career">
+              <h3>04 / Project Manager</h3>
+              <p>Direct multidisciplinary construction teams, site schedules, budgets, and build quality.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="admissions" class="bp-section" data-anim>
+      <div class="bp-wrap">
+        <div class="bp-admit">
+          <div>
+            <p class="bp-sheet-code">SHEET A-04 / ADMISSIONS CHECKLIST</p>
+            <h2 style="font-family: var(--bp-display); font-size: 32px;">Admission Requirements</h2>
+            <ul class="bp-req-list">
+              <li>01 / Form 138 or SHS Report Card</li>
+              <li>02 / PSA Birth Certificate</li>
+              <li>03 / 2x2 ID Photos (2 pcs)</li>
+              <li>04 / Certificate of Good Moral Character</li>
+              <li>05 / Passing SLSU Entrance Exam</li>
+            </ul>
+          </div>
+          <div class="bp-admit-cta">
+            <p>Pre-registration for the inaugural BS Architecture cohort (AY 2026-2027) is open.</p>
+            <button type="button" class="bp-btn" data-open-apply>Start Application</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bp-footer">
+    <div class="bp-wrap bp-footer-inner">
+      <span>SOUTHERN LEYTE STATE UNIVERSITY / MAIN CAMPUS, SAN ROQUE, SOGOD</span>
+      <a href="about.html">MEET THE DESIGN AGENCY &amp; 5 PERSONAL LOGOS</a>
+    </div>
+  </footer>
+
+  <!-- Shared Apply Modal -->
+  <div class="modal-backdrop" id="apply-modal" role="dialog" aria-modal="true" aria-labelledby="apply-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <h3 id="apply-title">Pre-Register: BS Architecture</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-apply aria-label="Close">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div id="apply-form-wrap">
+        <form id="apply-form" class="form-grid">
+          <div class="form-field"><label for="applicant-name">Full Name</label><input id="applicant-name" type="text" placeholder="Juan Dela Cruz" required /></div>
+          <div class="form-field"><label for="applicant-email">Email</label><input id="applicant-email" type="email" placeholder="name@example.com" required /></div>
+          <div class="form-field">
+            <label for="applicant-track">Career Track Interest</label>
+            <select id="applicant-track" required>
+              <option>Architectural Designer</option>
+              <option>Urban Planner</option>
+              <option>BIM Specialist</option>
+              <option>Project Manager</option>
+            </select>
+          </div>
+          <button type="submit" class="bp-btn" style="width: 100%;">Submit Pre-Registration</button>
+        </form>
+      </div>
+      <div id="apply-success-wrap" class="form-success" hidden>
+        <h4>Application Logged</h4>
+        <p>Thank you, <strong id="confirm-applicant-name">Applicant</strong>. Your interest in <strong id="confirm-track-name">BS Architecture</strong> has been recorded.</p>
+        <button type="button" id="apply-reset-btn" class="bp-btn">Done</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="switcher.js"></script>
+  <script>
+    document.querySelectorAll('[data-bp-layer]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const idx = btn.getAttribute('data-bp-layer');
+        document.querySelectorAll('[data-bp-layer]').forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+        document.querySelectorAll('[data-bp-pin]').forEach((p) => p.classList.toggle('is-active', p.getAttribute('data-bp-pin') === idx));
+      });
+    });
+  </script>
+</body>
+</html>
