@@ -73,35 +73,8 @@ function triggerHeroEntrance() {
 /* --------------------------------------------------------------------------
    2. Page Transition Curtain (index.html <-> about.html)
    -------------------------------------------------------------------------- */
-function initCurtainTransitions(reducedMotion) {
-  const curtain = document.querySelector('.curtain');
-  if (!curtain || reducedMotion) return;
-
-  if (sessionStorage.getItem('slsu_nav_curtain')) {
-    sessionStorage.removeItem('slsu_nav_curtain');
-    curtain.classList.add('instant');
-    requestAnimationFrame(() => {
-      requestAnimationFrame(() => {
-        curtain.classList.remove('instant');
-        curtain.classList.add('leave');
-      });
-    });
-  }
-
-  document.querySelectorAll('a[href]').forEach((link) => {
-    const href = link.getAttribute('href');
-    if (!href || href.startsWith('#') || href.startsWith('mailto:') || link.target === '_blank') return;
-
-    link.addEventListener('click', (e) => {
-      e.preventDefault();
-      sessionStorage.setItem('slsu_nav_curtain', '1');
-      curtain.classList.remove('leave');
-      curtain.classList.add('cover');
-      setTimeout(() => {
-        window.location.href = href;
-      }, 650);
-    });
-  });
+function initCurtainTransitions() {
+  // Instant native page navigation (curtain transition removed for snappy UX)
 }
 
 /* --------------------------------------------------------------------------
