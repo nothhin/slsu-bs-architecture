@@ -272,7 +272,10 @@
 .l-year.is-active .l-year-body p { max-height: 140px; opacity: 1; }
 
 /* Responsive */
-@media (max-width: 1100px) {
+@media (max-width: 1180px) {
+  .l-hero-grid { gap: 32px; }
+}
+@media (max-width: 900px) {
   .l-hero { min-height: auto; max-height: none; padding: 36px 0 48px; }
   .l-hero-grid { grid-template-columns: minmax(0, 1fr); gap: 36px; }
   .l-journey { flex-direction: column; height: auto; }

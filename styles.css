@@ -451,8 +451,12 @@ main { padding-top: var(--nav); }
   .loader, .cursor, .hover-img { display: none !important; }
   .expand-inner { clip-path: none !important; }
 }
-@media (max-width: 1100px) {
+@media (max-width: 1180px) {
   :root { --pad: 32px; }
+  .nav-links { gap: 24px; }
+}
+@media (max-width: 900px) {
+  :root { --pad: 28px; }
   .grid > *, .hero-bottom > * { grid-column: 1 / -1 !important; }
   .hero-bottom { row-gap: 24px; }
   .overview-media { position: static; margin-bottom: 48px; }
